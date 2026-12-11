@@ -125,6 +125,7 @@ const EngageModal: React.FC<EngageModalProps> = ({
                     <th style={styles.th}>-</th>
                       <th style={styles.th}>-</th>
                        <th style={styles.th}>Bhav</th>
+                           <th style={styles.th}>stack</th>
                     <th style={styles.th}>Exposure</th>
                     <th style={styles.th}>Date</th>
                   </tr>
@@ -181,7 +182,13 @@ const EngageModal: React.FC<EngageModalProps> = ({
                         </td>
                         <td style={styles.td}>
                           <span style={styles.exposurePill}>
-                            {(Number(r.stack || r.betamount) || 0).toLocaleString()}
+                            {(Number(r.stack || r.stack) || 0).toLocaleString()}
+                          </span>
+                        </td>
+
+                        <td style={styles.td}>
+                          <span style={styles.exposurePill}>
+                            {(Number(r.loss || r.loss) || 0).toLocaleString()}
                           </span>
                         </td>
 
